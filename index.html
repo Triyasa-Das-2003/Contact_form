@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Form</title>
+    <link rel="icon" href="./favicon1.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+
+<body class="bg-gray-900 text-white min-h-screen flex items-center justify-center p-4">
+
+
+    <div class="w-full max-w-3xl bg-gray-800 rounded-xl shadow-lg p-8">
+
+        <h1 class="text-3xl font-bold text-green-400 mb-2">Get in Touch</h1>
+        <p class="text-gray-400 mb-6">Fill out the form below to contact us</p>
+
+        <form class="space-y-6">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+                <div class="relative">
+                    <i class="fas fa-user absolute left-4 top-1/2 -translate-y-1/2 text-green-400"></i>
+                    <input type="text" placeholder="Name"
+                        class="w-full pl-12 py-3 rounded-lg bg-gray-700 border border-transparent focus:outline-none focus:border-green-400 placeholder-gray-400 name" />
+                    <p class="error-name text-red-500 text-sm mt-1"></p>
+
+                </div>
+
+                <div class="relative">
+                    <i class="fas fa-envelope absolute left-4 top-1/2 -translate-y-1/2 text-green-400"></i>
+                    <input type="email" placeholder="Email"
+                        class="email w-full pl-12 py-3 rounded-lg bg-gray-700 border border-transparent focus:outline-none focus:border-green-400 placeholder-gray-400" />
+                    <p class="error-email text-red-500 text-sm mt-1"></p>
+
+                </div>
+
+                <div class="relative">
+                    <i class="fas fa-phone absolute left-4 top-1/2 -translate-y-1/2 text-green-400"></i>
+                    <input type="number" placeholder="Phone"
+                        class="phone w-full pl-12 py-3 rounded-lg bg-gray-700 border border-transparent focus:outline-none focus:border-green-400 placeholder-gray-400" />
+                    <p class="error-phone text-red-500 text-sm mt-1"></p>
+
+                </div>
+
+                <div class="relative">
+                    <i class="fas fa-tag absolute left-4 top-1/2 -translate-y-1/2 text-green-400"></i>
+                    <input type="text" placeholder="Subject"
+                        class="subject w-full pl-12 py-3 rounded-lg bg-gray-700 border border-transparent focus:outline-none focus:border-green-400 placeholder-gray-400" />
+                    <p class="error-subject text-red-500 text-sm mt-1"></p>
+
+                </div>
+
+            </div>
+
+            <div class="relative">
+                <i class="fas fa-message absolute left-4 top-6 text-green-400"></i>
+                <textarea placeholder="Your Message"
+                    class="w-full pl-12 pt-5 pb-3 px-4 h-36 rounded-lg bg-gray-700 border border-transparent focus:outline-none focus:border-green-400 placeholder-gray-400 resize-none"></textarea>
+            </div>
+
+            <button type="submit"
+                class="w-full bg-green-400 text-black font-semibold py-3 rounded-lg hover:bg-green-500 transition flex items-center justify-center gap-2">
+                <span>Send Message</span>
+                <i class="fas fa-paper-plane"></i>
+            </button>
+
+        </form>
+
+        <div class="mt-10 pt-6 border-t border-gray-700 space-y-4">
+            <div class="flex items-center gap-4">
+                <i class="fas fa-map-marker-alt text-green-400"></i>
+                <span class="text-gray-400">123 Main Street, City, Country</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <i class="fas fa-envelope text-green-400"></i>
+                <span class="text-gray-400">contact@example.com</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <i class="fas fa-phone text-green-400"></i>
+                <span class="text-gray-400">+1 234 567 8900</span>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
